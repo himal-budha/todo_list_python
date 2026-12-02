@@ -1,4 +1,9 @@
-
+"""Add a new task.
+  View all tasks.
+  Mark a task as completed.
+  Remove a task.
+  Exit 
+"""
 tasks = []
 
 # 1. Add Task to the lists
